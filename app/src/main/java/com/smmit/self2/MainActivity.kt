@@ -59,8 +59,6 @@ class MainActivity : AppCompatActivity() {
     /** 퍼미션 목록 */
     private val requiredPermissions: Array<String> by lazy {
         val list = mutableListOf(
-            Manifest.permission.ACCESS_FINE_LOCATION,
-            Manifest.permission.ACCESS_COARSE_LOCATION,
             Manifest.permission.CAMERA
         )
 
